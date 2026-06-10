@@ -1,0 +1,5 @@
+Isla Huar;Calbuco;1200
+Saltos del Petrohue;Puerto Varas;2500
+Lago Todos los Santos;Puerto Varas;3000
+Frutillar Musical;Frutillar;1800
+Ruta Gastronomica;Llanquihue;2200
